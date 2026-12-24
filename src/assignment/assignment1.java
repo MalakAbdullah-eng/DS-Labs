@@ -1,4 +1,4 @@
-package assignment1;
+package assignment;
 
 public class assignment1 {
         // Node Classes
